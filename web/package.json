@@ -45,7 +45,7 @@
     "@electric-sql/pglite-socket": "^0.3.4",
     "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^22.20.8",
+    "@types/node": "^26.6.12",
     "@types/nodemailer": "^8.0.2",
     "@types/papaparse": "^5.5.2",
     "@types/react": "^19.3.4",
