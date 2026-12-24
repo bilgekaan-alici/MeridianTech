@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.*.local
+ml/.venv/
+__pycache__/
+.pytest_cache/
+.claude/settings.local.json
+# Backups hold everything, sign-in data included
+*.mbk
+*.mbf

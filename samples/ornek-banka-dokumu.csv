@@ -1,0 +1,23 @@
+Tarih,Tutar,Para birimi,Karşı taraf,Açıklama,Kategori
+01.09.2026,-185000,TRY,Maaş ödemesi,Eylül maaşları,payroll
+02.09.2026,-42000,TRY,Kadıköy Ofis Kira,Ofis kirası,rent
+05.09.2026,310000,TRY,Ege Lojistik A.Ş.,Fatura 2026-081 tahsilatı,revenue
+12.09.2026,-18500,TRY,Bulut Barındırma Ltd,Sunucu gideri,infrastructure
+18.09.2026,145000,TRY,Marmara Perakende,Fatura 2026-084 tahsilatı,revenue
+24.09.2026,-9800,TRY,Reklam platformları,Dijital reklam,marketing
+01.10.2026,-188000,TRY,Maaş ödemesi,Ekim maaşları,payroll
+02.10.2026,-42000,TRY,Kadıköy Ofis Kira,Ofis kirası,rent
+07.10.2026,295000,TRY,Ege Lojistik A.Ş.,Fatura 2026-092 tahsilatı,revenue
+12.10.2026,-19200,TRY,Bulut Barındırma Ltd,Sunucu gideri,infrastructure
+21.10.2026,152000,TRY,Marmara Perakende,Fatura 2026-095 tahsilatı,revenue
+27.10.2026,-11400,TRY,Reklam platformları,Dijital reklam,marketing
+01.11.2026,-188000,TRY,Maaş ödemesi,Kasım maaşları,payroll
+02.11.2026,-42000,TRY,Kadıköy Ofis Kira,Ofis kirası,rent
+06.11.2026,318000,TRY,Ege Lojistik A.Ş.,Fatura 2026-103 tahsilatı,revenue
+12.11.2026,-41000,TRY,Bulut Barındırma Ltd,Sunucu gideri (yıllık lisans),infrastructure
+25.11.2026,-10200,TRY,Reklam platformları,Dijital reklam,marketing
+01.12.2026,-190000,TRY,Maaş ödemesi,Aralık maaşları,payroll
+02.12.2026,-42000,TRY,Kadıköy Ofis Kira,Ofis kirası,rent
+05.12.2026,301000,TRY,Ege Lojistik A.Ş.,Fatura 2026-114 tahsilatı,revenue
+05.12.2026,301000,TRY,Ege Lojistik A.Ş.,Fatura 2026-114 tahsilatı,revenue
+08.12.2026,abc,TRY,Hatalı satır,Geçersiz tutar,other

@@ -1,0 +1,15 @@
+# Render blueprint for the Python service. The web application is deployed separately (docs/KURULUM.md).
+services:
+  - type: web
+    name: meridian-ml
+    runtime: docker
+    rootDir: ml
+    plan: starter
+    region: frankfurt # same region as the database (eu-central-1)
+    healthCheckPath: /health
+    autoDeploy: false
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: ML_SERVICE_TOKEN
+        generateValue: true # copy the generated value to ML_SERVICE_TOKEN of the web application
